@@ -1,5 +1,5 @@
-package Game2;
 
+package Game2;
 public class Laptop extends Item2 {
 
     public Laptop() {
